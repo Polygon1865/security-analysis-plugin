@@ -1,0 +1,18 @@
+{
+  "name": "security-analysis",
+  "displayName": "证券分析实战投研 (Security Analysis)",
+  "version": "1.0.0",
+  "description": "基于格雷厄姆与多德《证券分析》（1934经典初版）体系，对A股、港股、美股及可转债进行法医级财报排雷、资产负债表三层穿透、同业标准化对标与SOTP安全边际击球区拆解。",
+  "author": {
+    "name": "Polygon1865",
+    "url": "https://github.com/Polygon1865"
+  },
+  "homepage": "https://github.com/Polygon1865/security-analysis-plugin",
+  "repository": "https://github.com/Polygon1865/security-analysis-plugin",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "/security-analysis 深度拆解中国食品(00506.HK)，穿透合并报表现金并测算三档击球区间",
+    "/security-analysis 横向对标同行业两家A股或港股公司，评估分红转化率与调换机会",
+    "/security-analysis 按格雷厄姆择券二分法与债底覆盖标准拆解一只可转债的安全边际"
+  ]
+}

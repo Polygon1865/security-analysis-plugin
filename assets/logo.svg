@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <defs>
+    <linearGradient id="goldGrad" x1="32" y1="28" x2="224" y2="228" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="40" y1="40" x2="216" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer rounded shield / frame with >10% margin (28px inset) -->
+  <rect x="28" y="28" width="200" height="200" rx="40" fill="#0F172A" stroke="url(#goldGrad)" stroke-width="8"/>
+  <!-- Weighing Machine Balance Pillar & Base (Graham's Weighing Machine) -->
+  <path d="M92 194H164" stroke="url(#goldGrad)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M128 74V194" stroke="url(#goldGrad)" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="128" cy="68" r="10" fill="#FBBF24"/>
+  <!-- Tilted Balance Beam showing Margin of Safety (Value heavier than Price) -->
+  <path d="M68 102L188 86" stroke="#F8FAFC" stroke-width="8" stroke-linecap="round"/>
+  <!-- Left Pan (Market Price) -->
+  <path d="M68 102L54 138H82L68 102Z" stroke="url(#tealGrad)" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M50 138C50 147 58 153 68 153C78 153 86 147 86 138H50Z" fill="url(#tealGrad)"/>
+  <!-- Right Pan (Intrinsic Value - heavier / deeper) -->
+  <path d="M188 86L172 126H204L188 86Z" stroke="url(#goldGrad)" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M168 126C168 136 177 143 188 143C199 143 208 136 208 126H168Z" fill="url(#goldGrad)"/>
+</svg>
