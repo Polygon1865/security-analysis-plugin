@@ -1,7 +1,7 @@
 {
   "name": "security-analysis",
   "displayName": "证券分析实战投研 (Security Analysis)",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "基于格雷厄姆与多德《证券分析》（1934经典初版）体系，对A股、港股、美股及可转债进行法医级财报排雷、资产负债表三层穿透、同业标准化对标与SOTP安全边际击球区拆解。",
   "author": {
     "name": "Polygon1865",
